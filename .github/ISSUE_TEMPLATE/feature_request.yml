@@ -1,0 +1,19 @@
+name: Suggestion
+description: An idea for a new feature or an improvement.
+title: "[Idea] "
+labels: ["suggestion"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe your idea in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it be good?
+      description: What would it make better or easier? A comparison with the PlayStation version is welcome too.
+    validations:
+      required: false

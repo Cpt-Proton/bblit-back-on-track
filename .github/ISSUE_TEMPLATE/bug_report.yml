@@ -1,0 +1,54 @@
+name: Bug report
+description: Something in the game or the launcher does not work as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this!
+        The quickest way to a fix: press **Bug report** in the launcher. It packs the log and your settings into a ZIP file – attach that ZIP below.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe what you saw, and what you expected to happen instead.
+      placeholder: "In the Pirate Years, after the second ship, Bugs fell through the floor..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be reproduced?
+      description: Where in the game were you (era, level), and what did you do just before it happened? Does it happen every time?
+      placeholder: |
+        1. Load the save in slot 2
+        2. Jump onto the crate next to the door
+        3. ...
+    validations:
+      required: false
+  - type: textarea
+    id: zip
+    attributes:
+      label: Bug report ZIP
+      description: |
+        Drag the ZIP from the launcher's **Bug report** button here. If you had **Recording** switched on (Settings → Debug → Recording in the game), pick the recording too: it only records Bugs' movement, not video, so the bug can be replayed exactly.
+        Files up to 25 MB can be attached here. For a bigger ZIP, upload it to a file-sharing service and paste the link.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: You can find it in the launcher, under Info.
+      placeholder: "1.0.0-beta.1"
+    validations:
+      required: false
+  - type: input
+    id: system
+    attributes:
+      label: Your PC
+      description: Windows version and graphics card, if you know them.
+      placeholder: "Windows 11, Intel UHD 620"
+    validations:
+      required: false

@@ -1,5 +1,14 @@
 # Changelog
 
+## Beta 1.0.1
+
+### Mine or Mine?
+- The mine now always uses the original view distance, so nothing floats in the dark in the distance.
+- The golden carrot that couldn't be picked up on the last mine cart ride can now be collected.
+- The rails no longer disappear under the planks near the cart.
+- In Pirate's Cove, the ground no longer shows through the giant shells.
+- The torch in Bugs' hand is no longer silent.
+
 ## Beta 1.0 – first public release
 
 Made for the European 1.0 PC release of the game; other releases are not supported.

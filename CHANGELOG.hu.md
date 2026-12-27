@@ -1,5 +1,14 @@
 # Változások
 
+## Beta 1.0.1
+
+### Az én bányám!
+- A bányában mindig az eredeti látótávolság érvényes, így a távolban semmi nem lebeg a sötétben.
+- Felvehető az utolsó csillés rész eddig elérhetetlen aranyrépája.
+- A sínszálak már nem tűnnek el a deszkák alatt a csille közelében.
+- A Kalózöbölben a talaj már nem üt át az óriáskagylókon.
+- Tapsi kezében már nem néma a fáklya.
+
 ## Beta 1.0 – az első nyilvános kiadás
 
 Az európai 1.0-s PC-s kiadáshoz készült, más kiadást nem támogat.

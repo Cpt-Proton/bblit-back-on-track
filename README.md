@@ -135,7 +135,7 @@ To check yours, open PowerShell in that folder and run `Get-FileHash bugs.exe`. 
     <td width="50%" valign="top" align="center">
       <img src="assets/view_distance.jpg" width="100%" alt="The same place with the original and the extended view distance"><br>
       <b>2x view distance</b><br>
-      You can see twice as far as in the PS1 version, and characters and objects come out of the fog together with the level. It's on by default in the Authentic and Modern presets. Three levels always keep the original distance: Wabbit on the Run!, Magic Hare Blower and Vort "X" Room.
+      You can see twice as far as in the PS1 version, and characters and objects come out of the fog together with the level. It's on by default in the Authentic and Modern presets. A few levels always keep the original distance: Wabbit on the Run!, Magic Hare Blower, Mine or Mine? (the mine) and Vort "X" Room.
     </td>
     <td width="50%" valign="top" align="center">
       <img src="assets/language_select.webp" width="100%" alt="The PS1 language selector"><br>

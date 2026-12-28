@@ -1,5 +1,34 @@
 # Changelog
 
+## Beta 1.1 – Version support
+
+### Static recomp is complete
+- The mod now has its own program, BBLIT.exe. The original bugs.exe has to stay in the folder because the game's data comes from it, but the mod never launches or changes it.
+
+### Version support
+- The North American 1.6 and the Russian 1.6 (CITY) releases now work too, not just the European 1.0.
+- Disc images that carry the same game under a different label, now install as well.
+- If the launcher doesn't know your disc but everything the game needs is on it, it can still be installed, with a warning that nobody has tested it.
+- Every release gets the same game: the improvements the European version had over the American one are now there for everyone.
+
+### Russian release
+- You can choose between English and Russian, and the new menus are in Russian too.
+- Russian letters no longer run into each other.
+- The logo on the title screen no longer has a black box behind it.
+
+### Launcher
+- The animation at the end of an install or update now plays properly: the rabbit hole closes, then opens on the launcher. Before, the window disappeared and a new one popped up seconds later.
+- If an install fails or you cancel it, everything it copied is removed, even at the very last step, so you can try again in the same folder.
+- If the chosen folder already has a game in it, or there isn't enough space, the installer tells you right away, not only after you press Install.
+- The loading text and the installer's own error messages now follow the language you chose.
+- The terms of use are shown properly, without stray symbols.
+
+### Small things
+- The log file is now in English, which makes bug reports easier to read.
+- The warning on the Save states screen now fits in 4:3 in French and German.
+
+**Updating:** the launcher does everything by itself. If you use the ZIP, delete the old `bin\dsound.dll` after extracting the new files, and start `bin\BBLIT.exe`.
+
 ## Beta 1.0.1
 
 ### Mine or Mine?

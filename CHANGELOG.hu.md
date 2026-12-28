@@ -1,5 +1,34 @@
 # Változások
 
+## Beta 1.1 – Version support
+
+### Saját kód
+- A modnak mostantól saját kódja van, a BBLIT.exe. Az eredeti bugs.exe maradjon a mappában, mert a játék adatai abból jönnek, de a mod soha nem indítja el és nem módosítja.
+
+### Verziótámogatás
+- Az európai 1.0 mellett már az észak-amerikai 1.6 és az orosz 1.6 (CITY) kiadás is működik.
+- Azok a lemezképek is települnek, amelyeken ugyanez a játék van, csak más a címkéjük.
+- Ha a launcher nem ismeri a lemezedet, de minden rajta van, ami a játékhoz kell, akkor is telepítheted. Ilyenkor figyelmeztet, hogy ezt a kiadást még senki nem próbálta ki.
+- Mindegyik lemezről ugyanaz a játék lesz: ami az európai változatban jobb volt az amerikainál, azt most mindenki megkapja.
+
+### Orosz kiadás
+- Angol és orosz nyelv közül választhatsz, és az új menük is megvannak oroszul.
+- Az orosz betűk már nem csúsznak egymásra.
+- A címképernyőn a logó mögül eltűnt a fekete téglalap.
+
+### Launcher
+- Rendesen lejátszódik a telepítés és a frissítés végi animáció: a nyúlüreg bezárul, majd kinyílik a launcherre. Eddig az ablak eltűnt, és csak másodpercekkel később ugrott fel egy új.
+- Ha a telepítés nem sikerül, vagy megszakítod, minden bemásolt fájl eltűnik, még a legutolsó lépésnél is, így ugyanoda újra megpróbálhatod.
+- Ha a kiválasztott mappában már van játék, vagy nincs elég hely, a telepítő azonnal szól, nem csak a Telepítés gomb után.
+- A betöltés szövege és a telepítő saját hibaüzenetei is a választott nyelven jelennek meg.
+- A felhasználási feltételek rendesen látszanak, felesleges jelek nélkül.
+
+### Apróságok
+- A naplófájl angol lett, így a hibajelentéseket könnyebb elolvasni.
+- A Gyorsmentések képernyő figyelmeztetése franciául és németül is elfér 4:3-ban.
+
+**Frissítés:** a launcher mindent elintéz. Ha a ZIP-et használod, az új fájlok kicsomagolása után töröld a régi `bin\dsound.dll` fájlt, és a `bin\BBLIT.exe`-t indítsd.
+
 ## Beta 1.0.1
 
 ### Az én bányám!

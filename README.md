@@ -26,23 +26,16 @@ Both are on the [Releases](../../releases) page.
 
 ## What you need
 
-- To use the mod you need the original game disc, or an ISO image of it – specifically the European 1.0 release.
+- To use the mod you need an original PC disc of the game, or an ISO image of it.
 - Windows 10 or 11 and a graphics card with OpenGL 3.3.
 
 ## Supported versions
 
-| Release | | |
+| Release | | Languages |
 |---|---|---|
-| **Europe 1.0** | **Supported** | It has newer code than the US 1.6 and supports the most languages. Fixes over the 1.6, among others:<br>• the game quits properly when you close its window<br>• controller setup works reliably<br>• French keyboards get the right keys |
-| US 1.6 | Not supported | Digging through the game's files revealed that this is an older build: it identifies itself as "b1.6", it was compiled 16 days before the European 1.0, and it lacks fixes that are already in the European 1.0. Don't let the higher version number fool you. |
-
-**Is my copy the European 1.0?** Its `bugs.exe` (on the disc in `Datas\bin`) is 772,096 bytes, with this SHA-256:
-
-```
-74AB71E175A3F186460582CF5B870C2D216FF10D7FEDD683B960AA59269F1BE4
-```
-
-To check yours, open PowerShell in that folder and run `Get-FileHash bugs.exe`. The launcher checks it for you as well.
+| **Europe 1.0** | **Supported** | English, French, German, Spanish, Italian, Dutch, Hungarian |
+| **North America 1.6** | **Supported** | English, French, Spanish, Hungarian |
+| **Other versions** | Should work | Any other PC disc with the same file structure. The launcher checks the disc. |
 
 ## Presets
 
@@ -147,7 +140,7 @@ To check yours, open PowerShell in that folder and run `Get-FileHash bugs.exe`. 
 
 ## Fixes
 
-**What has changed?** Lost in Time was made for the PlayStation, and the PC version followed a few months later, built for the computers and graphics cards of the day. On today's Windows and hardware it runs into trouble in many places. So the game got a completely new renderer: the picture is no longer drawn by the old PC code but by a new, modern one that follows the PS1 version. The sound handling has been rewritten too, and the controllers, the camera and the menus got plenty of fixes. The main ones are below.
+**What has changed?** Lost in Time was made for the PlayStation, and the PC version followed a few months later, built for the computers and graphics cards of the day. On today's Windows and hardware it runs into trouble in many places. So the game got a completely new renderer: the picture is no longer drawn by the old PC code but by a new, modern one that follows the PS1 version. **The new renderer is fast, and it was optimised to keep input lag as low as possible.** The sound handling has been rewritten too, and the controllers, the camera and the menus got plenty of fixes. The main ones are below.
 
 - **Starting the game** – The original needed the CD in the drive and a registry entry written by an old installer – and on modern Windows it often wouldn't even start. This version runs from a single folder on Windows 10 and 11, no installation required. The game's files are never modified: all fixes are applied in memory while it runs.
 - **Colours and brightness** – The PC version was roughly half as bright as the PlayStation one, its textures looked washed out and cold, and lighting and transparency blended differently. Colours, brightness and effects now match the PS1 version. Where the port had even recoloured whole levels (some Pirate Years levels, for example), the original darker, dusky colours are back.
@@ -165,15 +158,9 @@ Every fix in detail: [website](https://bblit.cptproton.dev/#javitasok) · [CHANG
 ## FAQ
 
 <details>
-<summary><b>Why is EUROPE 1.0 the only supported version for now?</b></summary>
-
-Because it has the newest code and the most languages – the US version's code is simply older. The new renderer and the fixes had to be built for one specific version, and this was the best one to start with. Other versions are next on the roadmap: I'm working on making the mod independent of the game's original program file, and once that's done, more releases can follow.
-</details>
-
-<details>
 <summary><b>Will there be a Linux version?</b></summary>
 
-For a Linux version, the whole game has to be reverse engineered first. That's still a lot of work, and I don't know what obstacles lie ahead. So: I'm working on it, and if I manage it, there will probably be a Linux version – but no promises.
+That's the goal. As of Beta 1.1, the mod runs on its own program and no longer launches the original bugs.exe. The next step is to replace the parts that still depend on Windows.
 </details>
 
 <details>
